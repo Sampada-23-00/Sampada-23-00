@@ -64,3 +64,4 @@ Currently exploring and contributing to open-source projects focused on AI/ML, b
 - 💼 LinkedIn: https://www.linkedin.com/in/sampada0214/
 - 🧩 LeetCode: https://leetcode.com/u/sam_z/
 - 📧 sampada.waghode@gmail.com
+[Sampada_Waghode_AI_Engineer_Resume_v5.pdf](https://github.com/user-attachments/files/35928466/Sampada_Waghode_AI_Engineer_Resume_v5.pdf)
