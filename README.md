@@ -62,9 +62,4 @@
 
 **LLM work:** LLaMA · Gemma · Claude API · LoRA/QLoRA · MCP · RAG · hybrid search · re-ranking · LLM-as-judge · eval sets · regression tracking
 
-### 📊 GitHub stats
 
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Sampada-23-00&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sampada-23-00&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>
