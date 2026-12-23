@@ -24,7 +24,7 @@
 | Project | What it does | Result |
 |---|---|---|
 | [**LockSmith**](https://github.com/Sampada-23-00/locksmith) | AI agent that finds and fixes concurrency bugs in payment code; a non-AI verifier tests each fix on unseen workloads | 18/18 fixes accepted · ~$0.08 per bug |
-| **Hybrid Retrieval & Document Extraction** | RAG with hybrid search (keyword + vector) and re-ranking; LLM extracts structured fields from documents | Measured with precision and recall |
+| [**Nistula Guest Message Handler**](https://github.com/Sampada-23-00/nistula-technical-assessment) | FastAPI service that receives villa guest messages from any channel, classifies intent with Claude AI, and drafts replies | One API for all guest channels |
 | [**Post-Mortem Intelligence**](https://github.com/Sampada-23-00/Post-Mortem-Intelligence) | 9-stage ML monitoring pipeline with drift detection (PSI, KS-test) and root-cause analysis | Ranks drifted features by likely cause |
 | [**Uber Surge Pricing**](https://github.com/Sampada-23-00/Uber_Surge_Pricing) | Surge pricing model served as a FastAPI batch-prediction API | R² = 0.88 · Docker + DVC |
 
